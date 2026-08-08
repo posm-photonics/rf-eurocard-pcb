@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "PAT1220C3DBT5"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "PAT1220C3DBT5")
+        (spec "default")
+    )
+)

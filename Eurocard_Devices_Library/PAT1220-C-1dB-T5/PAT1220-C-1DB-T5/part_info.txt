@@ -1,0 +1,9 @@
+Manufacturer=Susumu
+PartNumber=PAT1220-C-1DB-T5
+PartCategory=Attenuator or Isolator
+PackageCategory=Other
+PinCount=3
+Version=1.2
+Released=2018-12-03 13:54:41
+Downloaded=2026-06-17 06:40:47
+3D=Y

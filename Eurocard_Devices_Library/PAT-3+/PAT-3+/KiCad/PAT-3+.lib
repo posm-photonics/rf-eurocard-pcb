@@ -1,0 +1,27 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model PAT-3+
+#/13403524/1943676/2.50/4/0/Attenuator or Isolator
+DEF PAT-3+ AT 0 30 Y Y 1 F N
+F0 "AT" 1250 700 50 H V L CNN
+F1 "PAT-3+" 1250 600 50 H V L CNN
+F2 "PAT3" 1250 500 50 H I L CNN
+F3 "https://www.minicircuits.com/pdfs/PAT-3+.pdf" 1250 400 50 H I L CNN
+F4 "Miniature Ceramic Fixed Attenuator 50 1W 3dB DC to 7000 MHz" 1250 300 50 H I L CNN "Description"
+F5 "1.45" 1250 200 50 H I L CNN "Height"
+F6 "Mini-Circuits" 1250 100 50 H I L CNN "Manufacturer_Name"
+F7 "PAT-3+" 1250 0 50 H I L CNN "Manufacturer_Part_Number"
+F8 "139-PAT-3+" 1250 -100 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/Mini-Circuits/PAT-3%2b?qs=Znm5pLBrcAIwGYdEzIZbUA%3D%3D" 1250 -200 50 H I L CNN "Mouser Price/Stock"
+F10 "" 1250 -300 50 H I L CNN "Arrow Part Number"
+F11 "" 1250 -400 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X INPUT 1 0 0 200 R 50 50 0 0 P
+X GND_1 2 700 -700 200 U 50 50 0 0 P
+X OUTPUT 3 1400 0 200 L 50 50 0 0 P
+X GND_2 4 700 700 200 D 50 50 0 0 P
+P 5 0 1 6 200 500 1200 500 1200 -500 200 -500 200 500 N
+ENDDRAW
+ENDDEF
+#
+#End Library

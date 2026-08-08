@@ -1,0 +1,18 @@
+.PAT1220-C-1DB-T5 :1 ;Attenuators 1dB 50ohm
+PAT1220C3DBT5
+*STM AT
+*NGS
+*PLB 1="1" 2="2" 3="3"
+*MXP 3
+*DFN PAT1220-C-1DB-T5
+~!Manufacturer_Name (Susumu)
+~!Manufacturer_Part_Number (PAT1220-C-1DB-T5)
+~!Mouser Part Number (754-PAT1220C-1DBT5)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Susumu/PAT1220-C-1DB-T5?qs=y7y%2FNpWpM9njXbWOHGcUow%3D%3D)
+~!Arrow Part Number (PAT1220-C-1DB-T5)
+~!Link Arrow Price/Stock (https://www.arrow.com/en/products/pat1220-c-1db-t5/susumu?region=europe)
+~!Link Datasheet (http://www.mouser.com/datasheet/2/392/Susumu_01192017_PAT-1206544.pdf)
+~!Height (0.5mm)
+~!3D_Model (PAT1220-C-1DB-T5)
+PAT1220-C-1DB-T5
+1.1!U 2.1!U 3.1!U 

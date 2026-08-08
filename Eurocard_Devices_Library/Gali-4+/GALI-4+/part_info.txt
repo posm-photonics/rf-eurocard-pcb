@@ -1,0 +1,9 @@
+Manufacturer=Mini-Circuits
+PartNumber=GALI-4+
+PartCategory=Integrated Circuit
+PackageCategory=Other
+PinCount=4
+Version=1.2
+Released=2024-09-14 15:27:36
+Downloaded=2026-06-10 22:59:36
+3D=Y

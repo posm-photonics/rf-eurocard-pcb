@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP PAT-3+
+D Miniature Ceramic Fixed Attenuator 50 1W 3dB DC to 7000 MHz
+K
+F https://www.minicircuits.com/pdfs/PAT-3+.pdf
+$ENDCMP
+#
+#End Doc Library

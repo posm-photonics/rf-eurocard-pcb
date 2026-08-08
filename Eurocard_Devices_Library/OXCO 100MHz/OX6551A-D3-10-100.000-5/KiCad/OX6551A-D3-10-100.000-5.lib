@@ -1,0 +1,28 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model OX6551A-D3-10-100.000-5
+#/19501547/1943676/2.50/5/2/Crystal or Oscillator
+DEF OX6551A-D3-10-100.000-5 Y 0 30 Y Y 1 F N
+F0 "Y" 1050 300 50 H V L CNN
+F1 "OX6551A-D3-10-100.000-5" 1050 200 50 H V L CNN
+F2 "OX6551AD3101000005" 1050 100 50 H I L CNN
+F3 "https://raltron.com/webproducts/specs/OCXO/OX6551A-D3-10-100.000-5.pdf" 1050 0 50 H I L CNN
+F4 "OCXO, 22 x 22 mm, Through Hole, 100 MHz, SINE WAVE, 5 V, +/-0.1 ppm, -40~85 C, TH" 1050 -100 50 H I L CNN "Description"
+F5 "10.5" 1050 -200 50 H I L CNN "Height"
+F6 "RALTRON" 1050 -300 50 H I L CNN "Manufacturer_Name"
+F7 "OX6551A-D3-10-100.000-5" 1050 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "" 1050 -500 50 H I L CNN "Mouser Part Number"
+F9 "" 1050 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "" 1050 -700 50 H I L CNN "Arrow Part Number"
+F11 "" 1050 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X VS 1 0 0 200 R 50 50 0 0 P
+X RF_OUT 2 0 -100 200 R 50 50 0 0 P
+X GND 3 0 -200 200 R 50 50 0 0 P
+X VC 4 1200 -100 200 L 50 50 0 0 P
+X REF 5 1200 0 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 1000 100 1000 -300 200 -300 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

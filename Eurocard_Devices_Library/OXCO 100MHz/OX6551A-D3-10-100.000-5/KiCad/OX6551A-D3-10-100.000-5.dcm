@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP OX6551A-D3-10-100.000-5
+D OCXO, 22 x 22 mm, Through Hole, 100 MHz, SINE WAVE, 5 V, +/-0.1 ppm, -40~85 C, TH
+K
+F https://raltron.com/webproducts/specs/OCXO/OX6551A-D3-10-100.000-5.pdf
+$ENDCMP
+#
+#End Doc Library

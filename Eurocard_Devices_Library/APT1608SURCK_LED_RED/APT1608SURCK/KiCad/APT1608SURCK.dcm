@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP APT1608SURCK
+D LED Uni-Color Red 650nm 2-Pin SMD T/R
+K
+F http://www.us.kingbright.com/images/catalog/SPEC/APT1608SURCK.pdf
+$ENDCMP
+#
+#End Doc Library

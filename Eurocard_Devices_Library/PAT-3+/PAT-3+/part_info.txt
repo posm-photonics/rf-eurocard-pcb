@@ -1,0 +1,9 @@
+Manufacturer=Mini-Circuits
+PartNumber=PAT-3+
+PartCategory=Attenuator or Isolator
+PackageCategory=Other
+PinCount=4
+Version=1.5
+Released=2020-12-14 17:16:13
+Downloaded=2026-05-20 02:38:59
+3D=N

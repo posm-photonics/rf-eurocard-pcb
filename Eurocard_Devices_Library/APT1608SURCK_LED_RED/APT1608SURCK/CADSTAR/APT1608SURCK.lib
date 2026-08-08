@@ -1,0 +1,18 @@
+.APT1608SURCK :1 ;LED Uni-Color Red 650nm 2-Pin SMD T/R
+LEDC1608X85N
+*STM LED
+*NGS
+*PLB 1="K" 2="A"
+*MXP 2
+*DFN APT1608SURCK
+~!Manufacturer_Name (Kingbright)
+~!Manufacturer_Part_Number (APT1608SURCK)
+~!Mouser Part Number (604-APT1608SURCK)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Kingbright/APT1608SURCK?qs=SO8VdE%2FgosEMhHbp2z1B7Q%3D%3D)
+~!Arrow Part Number (APT1608SURCK)
+~!Link Arrow Price/Stock (https://www.arrow.com/en/products/apt1608surck/kingbright?region=nac)
+~!Link Datasheet (http://www.us.kingbright.com/images/catalog/SPEC/APT1608SURCK.pdf)
+~!Height (0.85mm)
+~!3D_Model (APT1608SURCK)
+APT1608SURCK
+1.1!U 2.1!U 

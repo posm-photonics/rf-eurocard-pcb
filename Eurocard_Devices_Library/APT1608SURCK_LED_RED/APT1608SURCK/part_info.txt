@@ -1,0 +1,9 @@
+Manufacturer=Kingbright
+PartNumber=APT1608SURCK
+PartCategory=LED
+PackageCategory=LEDs Chip
+PinCount=2
+Version=1.1
+Released=2018-07-13 15:57:51
+Downloaded=2026-06-22 05:20:59
+3D=Y

@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "APT1608SURCK"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2019-02-04-11:15:55)
+    (mountForm default
+        (footprintRef "LEDC1608X85N")
+        (spec "System")
+    )
+)

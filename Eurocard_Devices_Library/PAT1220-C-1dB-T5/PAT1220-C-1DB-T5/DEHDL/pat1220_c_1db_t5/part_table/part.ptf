@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'PAT1220_C_1DB_T5'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Susumu", "PAT1220-C-1DB-T5" (!) = "", "PAT1220C3DBT5", "Other", "754-PAT1220C-1DBT5", "https://www.mouser.co.uk/ProductDetail/Susumu/PAT1220-C-1DB-T5?qs=y7y%2FNpWpM9njXbWOHGcUow%3D%3D", "PAT1220-C-1DB-T5", "https://www.arrow.com/en/products/pat1220-c-1db-t5/susumu?region=europe", "Attenuators 1dB 50ohm", "http://www.mouser.com/datasheet/2/392/Susumu_01192017_PAT-1206544.pdf", "0.5 mm"
+END_PART
+
+END.

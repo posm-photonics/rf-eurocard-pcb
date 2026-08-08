@@ -1,0 +1,18 @@
+.GALI-4-plus- :1 ;RF Amplifier ML AMPL / SURF MT /       RoHS
+GVA63
+*STM IC
+*NGS
+*PLB 1="RF-IN" 2="GND_1" 3="RF-OUT & DC-IN" 4="GND_2"
+*MXP 4
+*DFN GALI-4-plus-
+~!Manufacturer_Name (Mini-Circuits)
+~!Manufacturer_Part_Number (GALI-4+)
+~!Mouser Part Number (139-GALI-4)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Mini-Circuits/GALI-4%2b?qs=xZ%2FP%252Ba9zWqYQ3Eze9V5DiQ%3D%3D)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (https://www.minicircuits.com/pdfs/GALI-4+.pdf)
+~!Height (1mm)
+~!3D_Model (GALI-4+)
+GALI-4-plus-
+1.1!U 2.1!U 3.1!U 4.1!U 

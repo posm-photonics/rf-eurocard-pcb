@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'GALI_4_'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Mini-Circuits", "GALI-4+" (!) = "", "GVA63", "Other", "139-GALI-4", "https://www.mouser.co.uk/ProductDetail/Mini-Circuits/GALI-4%2b?qs=xZ%2FP%252Ba9zWqYQ3Eze9V5DiQ%3D%3D", "", "", "RF Amplifier ML AMPL / SURF MT /       RoHS", "https://www.minicircuits.com/pdfs/GALI-4+.pdf", "1 mm"
+END_PART
+
+END.

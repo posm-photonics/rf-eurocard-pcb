@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "PAT1220-C-1DB-T5"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2026-03-29-20:12:24)
+    (mountForm default
+        (footprintRef "PAT1220C3DBT5")
+        (spec "System")
+    )
+)

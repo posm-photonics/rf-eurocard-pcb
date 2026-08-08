@@ -1,0 +1,55 @@
+PCBNEW-LibModule-V1  2026-05-20 02:38:59
+# encoding utf-8
+Units mm
+$INDEX
+PAT3
+$EndINDEX
+$MODULE PAT3
+Po 0 0 0 15 6a0d10b3 00000000 ~~
+Li PAT3
+Cd PAT-3+-1
+Kw Attenuator or Isolator
+Sc 0
+At SMD
+AR 
+Op 0 0 0
+T0 -0.340 -0 1.27 1.27 0 0.254 N V 21 N "AT**"
+T1 -0.340 -0 1.27 1.27 0 0.254 N I 21 N "PAT3"
+DS -4.6 -3.92 3.92 -3.92 0.1 24
+DS 3.92 -3.92 3.92 3.92 0.1 24
+DS 3.92 3.92 -4.6 3.92 0.1 24
+DS -4.6 3.92 -4.6 -3.92 0.1 24
+DS -1.5 -0 -1.5 -0 0.2 24
+DS 1.5 -0 1.5 -0 0.2 24
+DS -3.4 -0 -3.4 -0 0.2 21
+DS -3.6 -0 -3.6 -0 0.2 21
+DA 0 -0 -1.500 -0 -1800 0.2 24
+DA 0 -0 1.500 -0 -1800 0.2 24
+DA -3.5 -0 -3.400 -0 -1800 0.2 21
+DA -3.5 -0 -3.600 -0 -1800 0.2 21
+$PAD
+Po -2.160 -0
+Sh "1" R 1.520 1.520 0 0 900
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 0.000 2.095
+Sh "2" R 1.650 2.030 0 0 900
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 2.160 -0
+Sh "3" R 1.520 1.520 0 0 900
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 0.000 -2.095
+Sh "4" R 1.650 2.030 0 0 900
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$EndMODULE PAT3
+$EndLIBRARY
